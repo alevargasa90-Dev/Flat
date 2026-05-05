@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <title>Cypresside Townhouses</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Load the compiled application.css and reload it on Turbo navigations -->
+  <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+</head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <%= link_to 'Cypresside Townhouses', root_path %>
+        </div>
+        <!-- Hamburger checkbox for mobile menu toggle -->
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">&#9776;</label>
+        <ul class="nav-links">
+          <li><%= link_to 'Home', root_path %></li>
+          <li><%= link_to 'Gallery', gallery_path %></li>
+          <li><%= link_to 'Availability', 'https://flatratepm.appfolio.com/listings?filters%5Bproperty_list%5D=Cypresside+Townhouses', class: 'btn-primary', target: '_blank' %></li>
+          <li><%= link_to 'Contact Us', contact_us_path %></li>
+          <li><%= link_to 'About Us', about_us_path %></li>
+        </ul>
+      </nav>
+
+    </header>
+    <main>
+      <%= yield %>
+    </main>
+    <footer>
+      <p>&copy; <%= Date.current.year %> Cypresside Townhouses. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+<section class="section">
+  <h1>Contact Us</h1>
+  <p>Have questions or want to schedule a tour? Send us a message and we’ll be happy to help.</p>
+
+  <div class="contact-info">
+    <p><strong>Address:</strong> 123 Cypresside Townhouses, Orlando, FL</p>
+    <p><strong>Phone:</strong> (407) 555‑1234</p>
+    <p><strong>Email:</strong> info@cypressidetownhouses.com</p>
+  </div>
+
+  <div class="contact-form">
+    <!-- For demonstration only; this form does not persist data -->
+    <%= form_with url: '#', method: :post do |f| %>
+      <div>
+        <%= f.label :name, 'Your Name' %>
+        <%= f.text_field :name, required: true %>
+      </div>
+      <div>
+        <%= f.label :email, 'Email Address' %>
+        <%= f.email_field :email, required: true %>
+      </div>
+      <div>
+        <%= f.label :message, 'Message' %>
+        <%= f.text_area :message, rows: 5, required: true %>
+      </div>
+      <div>
+        <%= f.submit 'Send Message', class: 'btn-primary' %>
+      </div>
+    <% end %>
+  </div>
+</section>
